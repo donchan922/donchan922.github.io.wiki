@@ -1,1 +1,25 @@
-Welcome to the donchan922.github.io wiki!
+## Requirement
+- Hugo >= 0.82.0
+
+## Update theme
+```shell
+$ rm -rf themes/PaperMod
+# e.g. v7.0
+$ git clone https://github.com/adityatelange/hugo-PaperMod themes/PaperMod --depth=1 --branch v7.0
+```
+
+## Add content
+```shell
+$ hugo new posts/my-first-post.md
+$ hugo server -D
+```
+
+Access to http://localhost:1313/posts/my-first-post/
+
+## Deploy
+```shell
+$ hugo
+$ git add .
+$ git commit -m "xxx"
+$ git push origin HEAD
+```
