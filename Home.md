@@ -1,5 +1,5 @@
 ## Requirement
-- Hugo >= 0.82.0
+- Hugo >= 0.112.4
 
 ## Update theme
 ```shell
