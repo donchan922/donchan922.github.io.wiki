@@ -18,8 +18,8 @@ Access to http://localhost:1313/posts/my-first-post/
 
 ## Deploy
 ```shell
-hugo
+hugo --cleanDestinationDir
 git add .
-git commit -m "Update README"
+git commit -m "Update doc"
 git push origin HEAD
 ```
